@@ -7,5 +7,5 @@ JSONPlaceholder comes with a set of 6 common resources:
 * [/albums](https://jsonplaceholder.typicode.com/albums)	100 albums
 * [/photos](https://jsonplaceholder.typicode.com/photos)	5000 photos
 * [/todos](https://jsonplaceholder.typicode.com/todos)	200 todos
-* [/users](https://jsonplaceholder.typicode.com/users)	10 users
+* [/users](https://jsonplaceholder.typicode.com/users)	10 user
 
