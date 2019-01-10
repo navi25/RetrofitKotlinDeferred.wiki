@@ -1,4 +1,4 @@
-[A Fake Online REST API for Testing and Prototyping](https:  jsonplaceholder.typicode.com ) 
+[A Fake Online REST API for Testing and Prototyping](https://jsonplaceholder.typicode.com ) 
 
 JSONPlaceholder comes with a set of 6 common resources:
 
