@@ -9,6 +9,41 @@ JSONPlaceholder comes with a set of 6 common resources:
 * [/todos](https://jsonplaceholder.typicode.com/todos)	200 todos
 * [/users](https://jsonplaceholder.typicode.com/users)	10 user
 
+```kotlin
+//Add the following to the App dependencies
+// build.gradle(Module: app)
+dependencies {
+
+    def moshiVersion="1.8.0"
+    def retrofit2_version = "2.5.0"
+    def okhttp3_version = "3.12.0"
+    def kotlinCoroutineVersion = "1.0.1"
+
+     
+    //Moshi
+    implementation "com.squareup.moshi:moshi-kotlin:$moshiVersion"
+    kapt "com.squareup.moshi:moshi-kotlin-codegen:$moshiVersion"
+
+    //Retrofit2
+    implementation "com.squareup.retrofit2:retrofit:$retrofit2_version"
+    implementation "com.squareup.retrofit2:converter-moshi:$retrofit2_version"
+    implementation "com.jakewharton.retrofit:retrofit2-kotlin-coroutines-adapter:0.9.2"
+
+    //Okhttp3
+    implementation "com.squareup.okhttp3:okhttp:$okhttp3_version"
+    implementation 'com.squareup.okhttp3:logging-interceptor:3.11.0'
+
+    //Kotlin Coroutines
+    implementation "org.jetbrains.kotlinx:kotlinx-coroutines-android:$kotlinCoroutineVersion"
+    implementation "org.jetbrains.kotlinx:kotlinx-coroutines-core:$kotlinCoroutineVersion"
+
+    //Picasso for Image Loading
+    implementation 'com.squareup.picasso:picasso:2.71828'
+}
+```
+
+
+
 ## A simple example
 
 ```kotlin
