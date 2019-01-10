@@ -38,7 +38,9 @@ dependencies {
     implementation "org.jetbrains.kotlinx:kotlinx-coroutines-core:$kotlinCoroutineVersion"
 
     //Picasso for Image Loading
-    implementation 'com.squareup.picasso:picasso:2.71828'
+    implementation ('com.squareup.picasso:picasso:2.71828'){
+        exclude group: "com.android.support"
+    }
 }
 ```
 
